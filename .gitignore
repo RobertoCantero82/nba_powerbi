@@ -1,0 +1,12 @@
+# Power BI
+*.pbix.tmp
+.pbi/
+
+# Datos
+data/raw/
+data/clean/*.csv
+data/clean/*.parquet
+
+# Entorno
+.env
+venv/
