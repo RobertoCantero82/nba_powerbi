@@ -1,5 +1,7 @@
 # NBA Storylines
 
+![NBA Storylines](assets/banner_nba_powerbi.png)
+
 Dashboard de Power BI sobre la NBA centrado en jugadores españoles y europeos, con narrativas de temporada generadas mediante medidas DAX dinámicas.
 
 ## Objetivo
