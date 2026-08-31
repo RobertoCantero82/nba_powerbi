@@ -14,8 +14,8 @@ nba_powerbi/
 │   ├── raw/       datos crudos descargados con nba_api
 │   └── clean/     datos limpios y listos para cargar en Power BI
 ├── scripts/       extracción y limpieza de datos en Python
-├── powerbi/       archivo .pbix del dashboard
-├── docs/          documentación técnica adicional
+├── powerbi/       narrativa_nba.pbix, el archivo del dashboard
+├── docs/          NBA_Storylines_Informe_Inicial.md (plan y modelo de datos original)
 └── assets/        capturas de pantalla para portfolio
 ```
 
